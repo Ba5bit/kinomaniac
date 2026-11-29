@@ -1,0 +1,131 @@
+{
+ "seed": 87,
+ "items": {
+  "S01": {
+   "ok": true,
+   "note": ""
+  },
+  "S02": {
+   "ok": true,
+   "note": ""
+  },
+  "S03": {
+   "ok": true,
+   "note": ""
+  },
+  "S04": {
+   "ok": true,
+   "note": ""
+  },
+  "R01": {
+   "ok": true,
+   "note": "запросов 33, с expect 33"
+  },
+  "S05": {
+   "ok": false,
+   "note": "строк 0, нужно не меньше 15; в журнале нет ok или no_match"
+  },
+  "S21": {
+   "ok": false,
+   "note": "запросов из queries.json нет в журнале настоящей модели: 33, например 'Фильм про старого чабана, который спасает отару от волков'"
+  },
+  "R05": {
+   "ok": false,
+   "note": "прогонов по самому редкому запросу: нет"
+  },
+  "E01": {
+   "ok": true,
+   "note": ""
+  },
+  "E05": {
+   "ok": false,
+   "note": "самый длинный request 0 символов, больше всего входных токенов 0, каталог 778647 символов"
+  },
+  "S06": {
+   "ok": true,
+   "note": ""
+  },
+  "S07": {
+   "ok": true,
+   "note": "прошло 35"
+  },
+  "S08": {
+   "ok": true,
+   "note": ""
+  },
+  "S09": {
+   "ok": true,
+   "note": "верный ответ"
+  },
+  "S18": {
+   "ok": true,
+   "note": ""
+  },
+  "S10": {
+   "ok": true,
+   "note": "чужой id"
+  },
+  "S11": {
+   "ok": true,
+   "note": "повтор"
+  },
+  "S12": {
+   "ok": true,
+   "note": "четыре фильма"
+  },
+  "S13": {
+   "ok": true,
+   "note": "no_match"
+  },
+  "S14": {
+   "ok": true,
+   "note": "отказ"
+  },
+  "S15": {
+   "ok": true,
+   "note": "обрезанный ответ"
+  },
+  "S16": {
+   "ok": true,
+   "note": "нет связи"
+  },
+  "S17": {
+   "ok": true,
+   "note": "ошибка API 503"
+  },
+  "S19": {
+   "ok": true,
+   "note": ""
+  },
+  "S20": {
+   "ok": true,
+   "note": ""
+  },
+  "R02": {
+   "ok": true,
+   "note": ""
+  },
+  "R03": {
+   "ok": true,
+   "note": ""
+  },
+  "R04": {
+   "ok": true,
+   "note": ""
+  },
+  "E02": {
+   "ok": false,
+   "note": "ImportError: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`."
+  }
+ },
+ "info": [
+  "Коммитов: 4",
+  "Для сверки с источником: The Guns of Navarone (1961, 158 мин); Hitler: A Career (1977, 150 мин); Dumb and Dumber (1994, 107 мин)",
+  "Журнал: 0 строк; исходы {}; модели {}; $0.0000; отклонённых id 0. Эти числа должны совпасть с README."
+ ],
+ "levels": {
+  "Epic": true,
+  "Legendary": false,
+  "Rare": true
+ }
+}

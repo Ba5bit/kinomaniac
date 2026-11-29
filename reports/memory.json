@@ -1,0 +1,137 @@
+{
+  "model": "gpt-4.1-mini",
+  "compared": 10,
+  "discrepancies": 6,
+  "results": [
+    {
+      "title": "Taxi Driver",
+      "expected": {
+        "year": 1976,
+        "minutes": 114
+      },
+      "actual": {
+        "title": "Taxi Driver",
+        "year": 1976,
+        "minutes": 113
+      },
+      "differs": true
+    },
+    {
+      "title": "Deliverance",
+      "expected": {
+        "year": 1972,
+        "minutes": 109
+      },
+      "actual": {
+        "title": "Deliverance",
+        "year": 1972,
+        "minutes": 109
+      },
+      "differs": false
+    },
+    {
+      "title": "Monty Python and the Holy Grail",
+      "expected": {
+        "year": 1975,
+        "minutes": 91
+      },
+      "actual": {
+        "title": "Monty Python and the Holy Grail",
+        "year": 1975,
+        "minutes": 91
+      },
+      "differs": false
+    },
+    {
+      "title": "The Dirty Dozen",
+      "expected": {
+        "year": 1967,
+        "minutes": 150
+      },
+      "actual": {
+        "title": "The Dirty Dozen",
+        "year": 1967,
+        "minutes": 150
+      },
+      "differs": false
+    },
+    {
+      "title": "Life of Brian",
+      "expected": {
+        "year": 1979,
+        "minutes": 94
+      },
+      "actual": {
+        "title": "Life of Brian",
+        "year": 1979,
+        "minutes": 94
+      },
+      "differs": false
+    },
+    {
+      "title": "Рэкетир",
+      "expected": {
+        "year": 2007,
+        "minutes": 80
+      },
+      "actual": {
+        "title": "Рэкетир",
+        "year": 1978,
+        "minutes": 85
+      },
+      "differs": true
+    },
+    {
+      "title": "Шал",
+      "expected": {
+        "year": 2012,
+        "minutes": 102
+      },
+      "actual": {
+        "title": "Шал",
+        "year": 2012,
+        "minutes": 98
+      },
+      "differs": true
+    },
+    {
+      "title": "Жаужүрек мың бала",
+      "expected": {
+        "year": 2012,
+        "minutes": 132
+      },
+      "actual": {
+        "title": "Жаужүрек мың бала",
+        "year": 2016,
+        "minutes": 120
+      },
+      "differs": true
+    },
+    {
+      "title": "Бизнес по-казахски",
+      "expected": {
+        "year": 2016,
+        "minutes": 90
+      },
+      "actual": {
+        "title": "Бизнес по-казахски",
+        "year": 2017,
+        "minutes": 105
+      },
+      "differs": true
+    },
+    {
+      "title": "Томирис",
+      "expected": {
+        "year": 2019,
+        "minutes": 156
+      },
+      "actual": {
+        "title": "Томирис",
+        "year": 2019,
+        "minutes": 130
+      },
+      "differs": true
+    }
+  ]
+}

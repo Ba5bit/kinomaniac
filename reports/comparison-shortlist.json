@@ -1,0 +1,61 @@
+{
+  "model": "gpt-4.1-mini",
+  "mode": "big",
+  "repeats": 1,
+  "completed": true,
+  "planned_cases": 3,
+  "summary": {
+    "outcomes": {
+      "ok": 2,
+      "no_match": 1
+    },
+    "passed": 2,
+    "total": 3,
+    "pass_rate": 0.6666666666666666,
+    "foreign_ids": 0,
+    "violations": 0,
+    "prompt_tokens": 8241,
+    "completion_tokens": 224,
+    "seconds": 12.304499999999999,
+    "usd": null
+  },
+  "results": [
+    {
+      "model": "gpt-4.1-mini",
+      "mode": "big",
+      "repeat": 1,
+      "query": "Фильм про старого чабана, который спасает отару от волков",
+      "outcome": "ok",
+      "ids": [
+        "kz-02"
+      ],
+      "passed": true,
+      "violations": [],
+      "seconds": 8.6581
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "mode": "big",
+      "repeat": 1,
+      "query": "Қазақша қонақүй бизнесі туралы комедия",
+      "outcome": "ok",
+      "ids": [
+        "kz-04"
+      ],
+      "passed": true,
+      "violations": [],
+      "seconds": 1.721
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "mode": "big",
+      "repeat": 1,
+      "query": "Қазақ тіліндегі дала патшайымы туралы тарихи фильм",
+      "outcome": "no_match",
+      "ids": [],
+      "passed": false,
+      "violations": [],
+      "seconds": 1.9254
+    }
+  ]
+}
