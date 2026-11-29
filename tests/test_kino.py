@@ -149,6 +149,20 @@ def test_unknown_language_is_not_inferred(films):
     assert not kino.matches(films[0], kino.Filters(languages=["казахский"]))
 
 
+@pytest.mark.parametrize("language", ["қазақ", "қазақша", "қазақ тілі", "Kazakh"])
+def test_kazakh_language_alias_keeps_matching_film(films, language):
+    client = Fake(filters={"languages": [language]})
+    assert kino.pick(client, "test", "query", films) == ("ok", ["a"])
+
+
+def test_unknown_filter_language_is_preserved(films):
+    client = Fake(filters={"languages": ["несуществующий"]})
+    filters, outcome = kino.extract_filters(client, "test", "query", films)
+    assert outcome == "ok"
+    assert filters.languages == ["несуществующий"]
+    assert not any(kino.matches(film, filters) for film in films)
+
+
 def test_refusal(films):
     assert kino.pick(Fake(refusal=True), "test", "фильм", films) == ("refusal", [])
 
@@ -201,6 +215,24 @@ def test_evaluation_requires_quality(films):
     assert evaluate("no_match", [], {"no_match": True}, films)[0]
     assert not evaluate("no_connection", [], {"no_match": True}, films)[0]
     assert not evaluate("ok", ["b"], {"filters": {"max_minutes": 90}}, films)[0]
+
+
+@pytest.mark.parametrize("outcome", ["error_404", "error_401", "error_429", "no_connection"])
+def test_suite_stops_after_api_error(films, monkeypatch, outcome):
+    import check
+
+    calls = []
+
+    def failed_pick(client, model, query, catalogue):
+        calls.append(query)
+        return outcome, []
+
+    monkeypatch.setattr(check, "pick", failed_pick)
+    queries = [{"query": "test", "expect": {}}] * 33
+    results = check.run_suite(None, "test", films, queries, "small", 3)
+    assert len(calls) == 1
+    assert len(results) == 1
+    assert results[0]["outcome"] == outcome
 
 
 def test_retrieval_cosine_filters_and_bound(films, monkeypatch):

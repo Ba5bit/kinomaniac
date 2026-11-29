@@ -92,6 +92,9 @@ def run_suite(client, model, films, queries, mode, repeats):
             print(
                 f"{repeat + 1}: {'PASS' if passed else 'FAIL'} {outcome}: {item['query']}"
             )
+            if outcome == "no_connection" or outcome.startswith("error_"):
+                print("Прогон остановлен из-за ошибки API. Частичный отчёт сохранится.")
+                return results
     return results
 
 
@@ -100,10 +103,13 @@ def main():
     parser.add_argument("--model")
     parser.add_argument("--mode", choices=["small", "big", "full"], default="small")
     parser.add_argument("--repeats", type=int, default=1)
+    parser.add_argument("--limit", type=int, help="Проверить только первые N запросов")
     parser.add_argument("--output", default="reports/evaluation.json")
     arguments = parser.parse_args()
     if arguments.repeats < 1:
         parser.error("Количество повторов должно быть положительным")
+    if arguments.limit is not None and arguments.limit < 1:
+        parser.error("Количество запросов должно быть положительным")
     client = make_client()
     model = arguments.model or os.getenv("OPENAI_MODEL", "gpt-4.1-mini")
     catalogue_path = Path(
@@ -111,6 +117,8 @@ def main():
     )
     films = json.loads(catalogue_path.read_text(encoding="utf-8"))
     queries = json.loads(Path("queries.json").read_text(encoding="utf-8"))
+    if arguments.limit is not None:
+        queries = queries[:arguments.limit]
     # Считаем токены до первого платного вызова, включая режим полного каталога.
     from prepare import count_tokens
 
@@ -136,6 +144,8 @@ def main():
                 "model": model,
                 "mode": arguments.mode,
                 "repeats": arguments.repeats,
+                "completed": len(rows) == len(queries) * arguments.repeats,
+                "planned_cases": len(queries) * arguments.repeats,
                 "summary": summary,
                 "results": rows,
             },
