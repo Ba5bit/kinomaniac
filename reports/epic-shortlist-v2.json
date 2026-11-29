@@ -17,7 +17,7 @@
     "prompt_tokens": 168010,
     "completion_tokens": 2541,
     "seconds": 80.2284,
-    "usd": null
+    "usd": 0.0712696
   },
   "results": [
     {
@@ -437,5 +437,14 @@
       "violations": [],
       "seconds": 1.9745
     }
-  ]
+  ],
+  "cost_basis": {
+    "source": "User-provided rates, 2026-11-29",
+    "unit": "USD per 1M tokens",
+    "method": "Standard input/output estimate; no cache discounts; not an invoice",
+    "rates": {
+      "input": 0.4,
+      "output": 1.6
+    }
+  }
 }

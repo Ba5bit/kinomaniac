@@ -1,0 +1,27 @@
+{
+  "cost_basis": {
+    "source": "User-provided rates, 2026-11-29",
+    "unit": "USD per 1M tokens",
+    "method": "Standard input/output estimate; no cache discounts; not an invoice"
+  },
+  "prices": {
+    "gpt-4.1-mini": {
+      "input": 0.4,
+      "output": 1.6
+    },
+    "gpt-4o-mini": {
+      "input": 0.15,
+      "output": 0.6
+    }
+  },
+  "total_estimated_usd": 0.6567893,
+  "priced_calls": 545,
+  "unpriced_calls": 99,
+  "experiments": {
+    "comparison-full.json": 0.2585732,
+    "comparison-shortlist.json": 0.0036548,
+    "epic-shortlist-v2.json": 0.0712696,
+    "model-a.json": 0.207018,
+    "model-b-4o-mini.json": 0.04806615
+  }
+}
