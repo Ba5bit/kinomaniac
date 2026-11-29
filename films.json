@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "tt0075314",
+    "title": "Taxi Driver",
+    "year": 1976,
+    "minutes": 114,
+    "genres": [
+      "криминал",
+      "драма"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский",
+      "испанский"
+    ],
+    "description": "Ветеран Вьетнама работает ночным таксистом в Нью-Йорке. Окружающее насилие и разложение усиливают его собственную тягу к жестокости.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/103"
+  },
+  {
+    "id": "tt0068473",
+    "title": "Deliverance",
+    "year": 1972,
+    "minutes": 109,
+    "genres": [
+      "драма",
+      "приключения",
+      "триллер"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Четверо друзей отправляются на сплав по реке, которую вскоре затопят. Поездка в американскую глушь превращается в опасное испытание.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/10669"
+  },
+  {
+    "id": "tt0071853",
+    "title": "Monty Python and the Holy Grail",
+    "year": 1975,
+    "minutes": 91,
+    "genres": [
+      "приключения",
+      "комедия",
+      "фэнтези"
+    ],
+    "countries": [
+      "Великобритания"
+    ],
+    "languages": [
+      "французский",
+      "латинский",
+      "английский"
+    ],
+    "description": "Король Артур собирает рыцарей Круглого стола и путешествует вместе с оруженосцем. На пути их ждут абсурдные приключения и невероятно упорный Чёрный рыцарь.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/762"
+  },
+  {
+    "id": "tt0061578",
+    "title": "The Dirty Dozen",
+    "year": 1967,
+    "minutes": 150,
+    "genres": [
+      "боевик",
+      "приключения",
+      "военный"
+    ],
+    "countries": [
+      "Великобритания",
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "латинский",
+      "английский",
+      "немецкий",
+      "французский",
+      "испанский"
+    ],
+    "description": "Двенадцать американских военных заключённых получают задание уничтожить нацистских офицеров в охраняемом замке. Успех операции может смягчить их приговоры.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/1654"
+  },
+  {
+    "id": "tt0079470",
+    "title": "Life of Brian",
+    "year": 1979,
+    "minutes": 94,
+    "genres": [
+      "комедия"
+    ],
+    "countries": [
+      "Великобритания"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Обычного молодого человека по имени Брайан принимают за мессию. Ему приходится спасаться от последователей и разбираться с нелепыми политическими конфликтами.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/583"
+  },
+  {
+    "id": "tt0066999",
+    "title": "Dirty Harry",
+    "year": 1971,
+    "minutes": 102,
+    "genres": [
+      "боевик",
+      "криминал",
+      "триллер"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "испанский",
+      "английский"
+    ],
+    "description": "Полицейский Гарри Каллахан преследует убийцу, терроризирующего Сан-Франциско. Когда преступник избегает наказания из-за процедурных нарушений, Гарри решает продолжить охоту.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/984"
+  },
+  {
+    "id": "tt0061418",
+    "title": "Bonnie and Clyde",
+    "year": 1967,
+    "minutes": 111,
+    "genres": [
+      "криминал",
+      "драма"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "История Бонни Паркер и Клайда Бэрроу, которые в 1930-е годы грабили банки в американских городах. Их преступный путь заканчивается гибелью.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/475"
+  },
+  {
+    "id": "tt0080453",
+    "title": "The Blue Lagoon",
+    "year": 1980,
+    "minutes": 104,
+    "genres": [
+      "мелодрама",
+      "приключения",
+      "драма"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "После кораблекрушения двое детей оказываются на тропическом острове. Потеряв единственного взрослого спутника, они растут вдали от цивилизации.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/5689"
+  },
+  {
+    "id": "tt0054953",
+    "title": "The Guns of Navarone",
+    "year": 1961,
+    "minutes": 158,
+    "genres": [
+      "боевик",
+      "приключения",
+      "драма",
+      "военный"
+    ],
+    "countries": [
+      "Великобритания",
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский",
+      "немецкий",
+      "греческий"
+    ],
+    "description": "Группа диверсантов союзников проникает на укреплённый остров. Им необходимо уничтожить огромные орудия, мешающие спасению окружённых солдат.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/10911"
+  },
+  {
+    "id": "tt0060862",
+    "title": "The Professionals",
+    "year": 1966,
+    "minutes": 117,
+    "genres": [
+      "боевик",
+      "приключения",
+      "вестерн"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский",
+      "испанский"
+    ],
+    "description": "Техасский миллионер нанимает четырёх искателей приключений. Они должны освободить его жену из рук мексиканского бандита.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/22383"
+  },
+  {
+    "id": "tt0079807",
+    "title": "Richard Pryor: Live in Concert",
+    "year": 1979,
+    "minutes": 78,
+    "genres": [
+      "комедия"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Запись концертного выступления Ричарда Прайора в театре Terrace в Лонг-Бич, Калифорния.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/22975"
+  },
+  {
+    "id": "tt0047673",
+    "title": "White Christmas",
+    "year": 1954,
+    "minutes": 120,
+    "genres": [
+      "комедия",
+      "музыкальный",
+      "мелодрама"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский",
+      "португальский"
+    ],
+    "description": "Два талантливых артиста объединяются после войны. Их музыкальный дуэт становится одним из самых популярных в шоу-бизнесе.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/13368"
+  },
+  {
+    "id": "tt0051390",
+    "title": "Cairo Station",
+    "year": 1958,
+    "minutes": 77,
+    "genres": [
+      "драма",
+      "криминал"
+    ],
+    "countries": [
+      "Египет"
+    ],
+    "languages": [
+      "арабский"
+    ],
+    "description": "Продавец газет на каирском вокзале одержим молодой продавщицей напитков. Она любит носильщика, который пытается организовать коллег для борьбы с эксплуатацией.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/47324"
+  },
+  {
+    "id": "tt0191182",
+    "title": "Hitler: A Career",
+    "year": 1977,
+    "minutes": 150,
+    "genres": [
+      "документальный"
+    ],
+    "countries": [
+      "Германия"
+    ],
+    "languages": [
+      "немецкий"
+    ],
+    "description": "Документальная хроника прослеживает приход Адольфа Гитлера к власти и историю Третьего рейха. Фильм исследует психологию толпы и механизмы массового обмана.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/60378"
+  },
+  {
+    "id": "tt0068562",
+    "title": "FTA",
+    "year": 1972,
+    "minutes": 97,
+    "genres": [
+      "документальный",
+      "музыкальный",
+      "комедия"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Джейн Фонда, Дональд Сазерленд и другие артисты путешествуют с антивоенной программой возле американских военных баз. Песнями и сценками они призывают солдат выступать против войны во Вьетнаме.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/102812"
+  },
+  {
+    "id": "tt0077751",
+    "title": "Alexandria… Why?",
+    "year": 1979,
+    "minutes": 133,
+    "genres": [
+      "драма"
+    ],
+    "countries": [
+      "Египет"
+    ],
+    "languages": [
+      "арабский",
+      "английский"
+    ],
+    "description": "Во время Второй мировой войны юный египтянин мечтает учиться киноискусству в Америке. Любовь и осознание последствий оккупации меняют его взгляды на себя и окружающий мир.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/40939"
+  },
+  {
+    "id": "tt0064038",
+    "title": "The Land",
+    "year": 1969,
+    "minutes": 130,
+    "genres": [
+      "драма"
+    ],
+    "countries": [
+      "Египет"
+    ],
+    "languages": [
+      "арабский"
+    ],
+    "description": "Египетская деревня борется с притеснениями крупного землевладельца. Фильм показывает, почему политическое угнетение не всегда объединяет обездоленных.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/123648"
+  },
+  {
+    "id": "tt0099685",
+    "title": "GoodFellas",
+    "year": 1990,
+    "minutes": 145,
+    "genres": [
+      "драма",
+      "криминал"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "итальянский",
+      "английский"
+    ],
+    "description": "Генри Хилл с юности оказывается под покровительством бруклинских гангстеров. Под руководством старшего товарища он поднимается по ступеням мафиозной иерархии.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/769"
+  },
+  {
+    "id": "tt0093058",
+    "title": "Full Metal Jacket",
+    "year": 1987,
+    "minutes": 116,
+    "genres": [
+      "драма",
+      "военный"
+    ],
+    "countries": [
+      "Великобритания",
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский",
+      "вьетнамский"
+    ],
+    "description": "Американский морской пехотинец наблюдает, как война разрушает человечность его товарищей. История проходит путь от жестокой подготовки до уличных боёв во Вьетнаме.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/600"
+  },
+  {
+    "id": "tt0087843",
+    "title": "Once Upon a Time in America",
+    "year": 1984,
+    "minutes": 229,
+    "genres": [
+      "драма",
+      "криминал"
+    ],
+    "countries": [
+      "Соединенные Штаты",
+      "Италия"
+    ],
+    "languages": [
+      "английский",
+      "французский",
+      "итальянский"
+    ],
+    "description": "Бывший гангстер возвращается на Манхэттен спустя десятилетия. Там ему приходится столкнуться с воспоминаниями и сожалениями о своей прежней жизни.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/311"
+  },
+  {
+    "id": "tt0098635",
+    "title": "When Harry Met Sally...",
+    "year": 1989,
+    "minutes": 96,
+    "genres": [
+      "комедия",
+      "мелодрама",
+      "драма"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Гарри и Салли спорят, возможна ли дружба между мужчиной и женщиной. Спустя много лет их собственные отношения всё ещё не дают простого ответа.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/639"
+  },
+  {
+    "id": "tt0087800",
+    "title": "A Nightmare on Elm Street",
+    "year": 1984,
+    "minutes": 91,
+    "genres": [
+      "ужасы"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Подростки становятся жертвами убийцы, который приходит к ним во сне. Нэнси ищет способ выманить его из кошмаров в реальный мир.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/377"
+  },
+  {
+    "id": "tt0098384",
+    "title": "Steel Magnolias",
+    "year": 1989,
+    "minutes": 119,
+    "genres": [
+      "комедия",
+      "драма",
+      "мелодрама"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "История салона красоты в Луизиане и трагедий, с которыми сталкиваются его посетительницы.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/10860"
+  },
+  {
+    "id": "tt0087928",
+    "title": "Police Academy",
+    "year": 1984,
+    "minutes": 96,
+    "genres": [
+      "комедия",
+      "криминал"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Новые правила открывают полицейскую академию самым разным новобранцам. Попавший туда вместо тюрьмы Махоуни неожиданно решает остаться, несмотря на конфликт с инструктором.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/9336"
+  },
+  {
+    "id": "tt0085333",
+    "title": "Christine",
+    "year": 1983,
+    "minutes": 110,
+    "genres": [
+      "ужасы"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Неуверенный школьник увлекается восстановлением старого автомобиля. По мере преображения машины меняется и её хозяин, отдаляясь от близких.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/8769"
+  },
+  {
+    "id": "tt0099077",
+    "title": "Awakenings",
+    "year": 1990,
+    "minutes": 120,
+    "genres": [
+      "драма"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Врач применяет экспериментальное лекарство, чтобы пробудить пациентов с редким заболеванием. Возвращение одного из них к жизни меняет и самого доктора.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/11005"
+  },
+  {
+    "id": "tt0097958",
+    "title": "National Lampoon's Christmas Vacation",
+    "year": 1989,
+    "minutes": 97,
+    "genres": [
+      "комедия"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Семья Гризволдов готовится отметить Рождество. Праздничным планам мешают неудачи, назойливые родственники и ожидание премии.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/5825"
+  },
+  {
+    "id": "tt0097722",
+    "title": "Lean On Me",
+    "year": 1989,
+    "minutes": 108,
+    "genres": [
+      "драма"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский",
+      "португальский",
+      "испанский"
+    ],
+    "description": "Новый директор берётся за школу с серьёзными проблемами. Его жёсткие методы требуют перемен от учеников, учителей и родителей.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/14621"
+  },
+  {
+    "id": "tt0092948",
+    "title": "Eddie Murphy Raw",
+    "year": 1987,
+    "minutes": 90,
+    "genres": [
+      "комедия"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Эдди Мёрфи выступает с пародиями на знаменитостей и шутками о любви, семье и повседневной жизни.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/17159"
+  },
+  {
+    "id": "tt0091939",
+    "title": "She's Gotta Have It",
+    "year": 1986,
+    "minutes": 84,
+    "genres": [
+      "комедия",
+      "мелодрама"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Нола Дарлинг встречается с тремя мужчинами, каждый из которых хочет исключительных отношений. Она сопротивляется попыткам ограничить её независимость.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/27995"
+  },
+  {
+    "id": "tt0117060",
+    "title": "Mission: Impossible",
+    "year": 1996,
+    "minutes": 110,
+    "genres": [
+      "приключения",
+      "боевик",
+      "триллер"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский",
+      "французский",
+      "чешский"
+    ],
+    "description": "После провала операции агента Итана Ханта подозревают в предательстве. Чтобы оправдать себя, он должен найти настоящего двойного агента.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/954"
+  },
+  {
+    "id": "tt0114369",
+    "title": "Se7en",
+    "year": 1995,
+    "minutes": 127,
+    "genres": [
+      "криминал",
+      "детектив",
+      "триллер"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Двое детективов разыскивают серийного убийцу, который связывает свои преступления с семью смертными грехами. Опытный следователь и его молодой напарник по-разному подходят к расследованию.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/807"
+  },
+  {
+    "id": "tt0118749",
+    "title": "Boogie Nights",
+    "year": 1997,
+    "minutes": 155,
+    "genres": [
+      "драма"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Режиссёр фильмов для взрослых замечает талант молодого работника ночного клуба. Быстрая слава приносит новому актёру успех, но его мечты сталкиваются с суровой реальностью.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/4995"
+  },
+  {
+    "id": "tt0109830",
+    "title": "Forrest Gump",
+    "year": 1994,
+    "minutes": 142,
+    "genres": [
+      "комедия",
+      "драма",
+      "мелодрама"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Человек с низким IQ добивается невероятных успехов и становится свидетелем важных исторических событий. Несмотря на достижения, счастье с любимой женщиной остаётся недостижимым.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/13"
+  },
+  {
+    "id": "tt0208092",
+    "title": "Snatch",
+    "year": 2000,
+    "minutes": 103,
+    "genres": [
+      "триллер",
+      "криминал"
+    ],
+    "countries": [
+      "Великобритания",
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский",
+      "русский"
+    ],
+    "description": "Две истории переплетаются: поиски украденного алмаза и неприятности боксёрского промоутера с жестоким гангстером.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/107"
+  },
+  {
+    "id": "tt0134119",
+    "title": "The Talented Mr. Ripley",
+    "year": 1999,
+    "minutes": 139,
+    "genres": [
+      "триллер",
+      "криминал",
+      "драма"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский",
+      "итальянский"
+    ],
+    "description": "Тома Рипли нанимают, чтобы вернуть из Италии сына богатого судовладельца. Войдя в жизнь молодого наследника, Том погружается в обман и преступления.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/1213"
+  },
+  {
+    "id": "tt0120338",
+    "title": "Titanic",
+    "year": 1997,
+    "minutes": 194,
+    "genres": [
+      "драма",
+      "мелодрама",
+      "триллер"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский",
+      "французский",
+      "немецкий",
+      "шведский",
+      "итальянский",
+      "русский"
+    ],
+    "description": "Пожилая Роза вспоминает своё путешествие на «Титанике». Она рассказывает о встрече с Джеком и первом и последнем рейсе корабля.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/597"
+  },
+  {
+    "id": "tt0120201",
+    "title": "Starship Troopers",
+    "year": 1997,
+    "minutes": 129,
+    "genres": [
+      "приключения",
+      "боевик",
+      "триллер",
+      "фантастика"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Молодой солдат Джонни Рико проходит путь от новобранца до офицера. Его служба разворачивается на фоне межзвёздной войны человечества с разумными насекомоподобными существами.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/563"
+  },
+  {
+    "id": "tt0120755",
+    "title": "Mission: Impossible II",
+    "year": 2000,
+    "minutes": 123,
+    "genres": [
+      "приключения",
+      "боевик",
+      "триллер"
+    ],
+    "countries": [
+      "Германия",
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Итан Хант пытается остановить бывшего агента, намеренного применить биологическое оружие. Миссия переносит его в Австралию и Испанию.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/955"
+  },
+  {
+    "id": "tt0109686",
+    "title": "Dumb and Dumber",
+    "year": 1994,
+    "minutes": 107,
+    "genres": [
+      "комедия"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Два недалёких друга находят чемодан с деньгами и отправляются вернуть его хозяйке. По дороге они попадают в нелепые приключения и начинают соперничать за её внимание.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/8467"
+  },
+  {
+    "id": "tt0119177",
+    "title": "Gattaca",
+    "year": 1997,
+    "minutes": 106,
+    "genres": [
+      "триллер",
+      "фантастика",
+      "детектив",
+      "мелодрама"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский",
+      "эсперанто"
+    ],
+    "description": "В будущем судьбу человека определяет его ДНК. Винсент, которому состояние здоровья закрывает путь в космос, решает проникнуть в космическую программу.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/782"
+  },
+  {
+    "id": "tt0110413",
+    "title": "Leon: The Professional",
+    "year": 1994,
+    "minutes": 110,
+    "genres": [
+      "триллер",
+      "криминал",
+      "драма"
+    ],
+    "countries": [
+      "Франция",
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "После убийства соседской семьи наёмный убийца Леон становится опекуном девочки Матильды. Она мечтает отомстить и хочет научиться его ремеслу.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/101"
+  },
+  {
+    "id": "tt0110632",
+    "title": "Natural Born Killers",
+    "year": 1994,
+    "minutes": 119,
+    "genres": [
+      "криминал",
+      "триллер",
+      "драма"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский",
+      "навахо",
+      "японский"
+    ],
+    "description": "Двое людей с тяжёлым детством становятся любовниками и серийными убийцами. Средства массовой информации превращают их преступления в повод для славы.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/241"
+  },
+  {
+    "id": "tt0114214",
+    "title": "The Quick and the Dead",
+    "year": 1995,
+    "minutes": 107,
+    "genres": [
+      "боевик",
+      "вестерн"
+    ],
+    "countries": [
+      "Япония",
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Таинственная женщина приезжает в город, захваченный известным стрелком. Она участвует в турнире, где соперники соревнуются в скорости стрельбы.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/12106"
+  },
+  {
+    "id": "tt0128853",
+    "title": "You've Got Mail",
+    "year": 1998,
+    "minutes": 119,
+    "genres": [
+      "комедия",
+      "мелодрама"
+    ],
+    "countries": [
+      "Соединенные Штаты"
+    ],
+    "languages": [
+      "английский"
+    ],
+    "description": "Владелец крупной книжной сети и хозяйка маленького магазина влюбляются друг в друга в интернете. Они не знают, что в обычной жизни являются конкурентами.",
+    "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+    "source_record": "https://www.themoviedb.org/movie/9489"
+  },
+  {
+    "id": "kz-01",
+    "title": "Рэкетир",
+    "year": 2007,
+    "minutes": 80,
+    "genres": [
+      "криминал",
+      "драма",
+      "боевик"
+    ],
+    "countries": [
+      "Казахстан"
+    ],
+    "languages": [
+      "русский"
+    ],
+    "description": "Начало 90-х, Алма-Ата. Подающий надежды боксёр Саян решает пробивать дорогу в жизни кулаками и уходит в рэкет, но быстро понимает, что за всё приходится платить.",
+    "source": "https://www.imdb.com/title/tt1677719/"
+  },
+  {
+    "id": "kz-02",
+    "title": "Шал",
+    "year": 2012,
+    "minutes": 102,
+    "genres": [
+      "драма",
+      "приключения"
+    ],
+    "countries": [
+      "Казахстан"
+    ],
+    "languages": [
+      "казахский",
+      "русский"
+    ],
+    "description": "«Старик и море» Хемингуэя, перенесённый в зимнюю казахскую степь: старый чабан в буран остаётся один на один с волками и спасает отару и собственную жизнь.",
+    "source": "https://en.wikipedia.org/wiki/The_Old_Man_(2012_film)"
+  },
+  {
+    "id": "kz-03",
+    "title": "Жаужүрек мың бала",
+    "year": 2012,
+    "minutes": 132,
+    "genres": [
+      "исторический",
+      "военный",
+      "драма"
+    ],
+    "countries": [
+      "Казахстан"
+    ],
+    "languages": [
+      "казахский"
+    ],
+    "description": "XVIII век, степь под ударами джунгар. Юный Сартай собирает отряд из молодых джигитов, чтобы сражаться за свободу своего народа.",
+    "source": "https://pro.imdb.com/title/tt1852040"
+  },
+  {
+    "id": "kz-04",
+    "title": "Бизнес по-казахски",
+    "year": 2016,
+    "minutes": 90,
+    "genres": [
+      "комедия"
+    ],
+    "countries": [
+      "Казахстан"
+    ],
+    "languages": [
+      "казахский",
+      "русский"
+    ],
+    "description": "Владелец убыточной гостиницы ждёт иностранного инвестора, но накануне презентации весь персонал увольняется, и на их места он зовёт своих родственников.",
+    "source": "https://en.wikipedia.org/wiki/Kazakh_Business"
+  },
+  {
+    "id": "kz-05",
+    "title": "Томирис",
+    "year": 2019,
+    "minutes": 156,
+    "genres": [
+      "исторический",
+      "драма",
+      "боевик"
+    ],
+    "countries": [
+      "Казахстан"
+    ],
+    "languages": [
+      "казахский",
+      "русский"
+    ],
+    "description": "История легендарной царицы степи, которая объединила племена саков и вступила в войну с персидским царём Киром.",
+    "source": "https://www.imdb.com/title/tt7985648/"
+  }
+]

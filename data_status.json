@@ -1,0 +1,9 @@
+{
+  "source": "https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset",
+  "usable_source_films": 34473,
+  "small": 50,
+  "big": 1200,
+  "small_missing_languages": 0,
+  "big_missing_languages": 0,
+  "language_policy": "From spoken_languages; incomplete records excluded"
+}
