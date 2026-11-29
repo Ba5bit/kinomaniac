@@ -10,3 +10,5 @@ tmp/
 *.pyc
 reports/local-*
 movies_metadata.csv
+
+.vscode/
