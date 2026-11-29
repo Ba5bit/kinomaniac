@@ -22,24 +22,24 @@
    "note": "запросов 33, с expect 33"
   },
   "S05": {
-   "ok": false,
-   "note": "строк 0, нужно не меньше 15; в журнале нет ok или no_match"
+   "ok": true,
+   "note": ""
   },
   "S21": {
-   "ok": false,
-   "note": "запросов из queries.json нет в журнале настоящей модели: 33, например 'Фильм про старого чабана, который спасает отару от волков'"
+   "ok": true,
+   "note": ""
   },
   "R05": {
-   "ok": false,
-   "note": "прогонов по самому редкому запросу: нет"
+   "ok": true,
+   "note": "прогонов по самому редкому запросу: gpt-4.1-mini 5, gpt-4.1-nano 0, gpt-4o-mini 3"
   },
   "E01": {
    "ok": true,
    "note": ""
   },
   "E05": {
-   "ok": false,
-   "note": "самый длинный request 0 символов, больше всего входных токенов 0, каталог 778647 символов"
+   "ok": true,
+   "note": "самый длинный request 778741 символов, больше всего входных токенов 214354, каталог 778647 символов"
   },
   "S06": {
    "ok": true,
@@ -47,7 +47,7 @@
   },
   "S07": {
    "ok": true,
-   "note": "прошло 35"
+   "note": "прошло 44"
   },
   "S08": {
    "ok": true,
@@ -114,14 +114,22 @@
    "note": ""
   },
   "E02": {
-   "ok": false,
-   "note": "ImportError: Using SOCKS proxy, but the 'socksio' package is not installed. Make sure to install httpx using `pip install httpx[socks]`."
+   "ok": true,
+   "note": ""
+  },
+  "E03": {
+   "ok": true,
+   "note": ""
+  },
+  "E04": {
+   "ok": true,
+   "note": ""
   }
  },
  "info": [
-  "Коммитов: 4",
-  "Для сверки с источником: The Guns of Navarone (1961, 158 мин); Hitler: A Career (1977, 150 мин); Dumb and Dumber (1994, 107 мин)",
-  "Журнал: 0 строк; исходы {}; модели {}; $0.0000; отклонённых id 0. Эти числа должны совпасть с README."
+  "Коммитов: 6",
+  "Для сверки с источником: She's Gotta Have It (1986, 84 мин); Richard Pryor: Live in Concert (1979, 78 мин); Рэкетир (2007, 80 мин)",
+  "Журнал: 644 строк; исходы {'ok': 486, 'no_match': 56, 'error_404': 99, 'invalid': 3}; модели {'gpt-4.1-mini': 345, 'gpt-4.1-nano': 99, 'gpt-4o-mini': 200}; $0.2085; отклонённых id 1. Эти числа должны совпасть с README."
  ],
  "levels": {
   "Epic": true,

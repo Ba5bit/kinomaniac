@@ -1,7 +1,7 @@
 # Киноманьяк
 
 Учебный подборщик фильмов. Цель: **Common + Rare + Epic**, без Telegram-бота.
-Реальные прогоны Common/Rare и сравнение Epic выполнены. Статические проверки текущих каталогов и журналов S03/S04/S05/S21/R01/R05/E01/E05 проходят. Остались финальная проверка нового коммита, сверка тарифов и независимая проверка пяти записей курса. Ограничения и результаты приведены ниже.
+**Автопроверки Common, Rare и Epic пройдены** на коммите `3e6abd9407`, seed 87: S01–S21, R01–R05, E01–E05; 44 теста прошли. Отчёт: `reports/final-check.json`. Legendary не реализуется. Ручная проверка фактов и тарифов остаётся отдельным этапом; ограничения и результаты приведены ниже.
 
 ## Запуск
 
@@ -83,12 +83,12 @@ uv run prepare.py recall
 # Rare: одинаковые 33 запроса, по 3 прогона на каждой модели.
 uv run check.py --model MODEL_A --repeats 3 --output reports/model-a.json
 # Перед следующей командой обнови тарифы под MODEL_B.
-uv run check.py --model MODEL_B --repeats 3 --output reports/model-b.json
+uv run check.py --model MODEL_B --repeats 3 --output reports/model-b-4o-mini.json
 uv run memory_experiment.py
 uv run show.py
 
 # Epic: одна облачная модель и одинаковые критерии.
-uv run check.py --model MODEL_A --mode big --output reports/epic-shortlist.json
+uv run check.py --model MODEL_A --mode big --output reports/epic-shortlist-v2.json
 uv run check.py --model MODEL_A --mode big --limit 3 --output reports/comparison-shortlist.json
 uv run check.py --model MODEL_A --mode full --limit 3 --output reports/comparison-full.json
 ```
@@ -129,6 +129,20 @@ uv run check.py --model MODEL_A --mode full --limit 3 --output reports/compariso
 
 ## Проверка и сдача
 
+Итог журнала при финальной проверке: **644 строки**. Исходы: `ok` — 486,
+`no_match` — 56, `error_404` — 99, `invalid` — 3. По моделям:
+`gpt-4.1-mini` — 345, `gpt-4.1-nano` — 99, `gpt-4o-mini` — 200.
+Отклонён один чужой ID. Строки включают отдельные этапы filters/choice и опыт
+памяти, поэтому их число не равно числу пользовательских запросов.
+
+Сумма известных полей `usd` — **$0.2085372** (в проверке округлена до $0.2085).
+Для **442 строк** стоимость не задана; это не полная стоимость экспериментов.
+Тарифы, использованные для известных значений, требуют сверки с провайдером.
+Ошибки недоступной nano сохранены в журнале и не считаются успешными прогонами.
+
+Флаг `--live` не использовался: он запускает отдельную проверку через локальную
+Ollama. Настоящие облачные прогоны уже выполнены и сохранены в журнале.
+
 ```powershell
 uv run pytest -q
 # После коммита проекта:
@@ -137,4 +151,6 @@ py -3 -I check/kino_check.py .
 
 Автопроверка берёт **последний коммит**, не текущие файлы. S05/S21 требуют настоящего журнала по всему набору, R05 — двух моделей по три прогона, E05 — настоящего полного каталога в промпте. L-проверки не относятся к выбранному объёму.
 
-Наблюдавшиеся результаты и незакрытые пункты: [STATUS.md](STATUS.md). Порядок обучения и коммитов: [LEARNING.md](LEARNING.md).
+В `reports/` оставлены итоговая автопроверка, результаты двух моделей, Epic v2,
+сравнение shortlist/full, опыт памяти, recall и подсчёт токенов. Полная история
+реальных вызовов, включая неудачные, сохранена в `calls.jsonl`.
